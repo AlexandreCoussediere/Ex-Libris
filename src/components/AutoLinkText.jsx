@@ -1,50 +1,70 @@
-import { useEffect, useState } from 'react';
+import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import fiches from '../../data/fiches.json';
+import fiches from '../data/fiches.json';
 
-const AutoLinkText = ({ text, currentId }) => {
-  const [wordMap, setWordMap] = useState(new Map());
-
-  useEffect(() => {
+const AutoLinkText = ({ text = '', currentId }) => {
+  const wordMap = useMemo(() => {
     const map = new Map();
-    fiches.forEach(f => {
-      if (f.id === currentId) return;
+
+    fiches.forEach((f) => {
+      if (String(f.id) === String(currentId)) return;
+
       if (f.titre) {
-        const key = f.titre.toLowerCase();
-        if (!map.has(key)) map.set(key, f.id);
+        map.set(f.titre.toLowerCase(), f.id);
       }
-      (f.motsCles || []).forEach(w => {
+
+      (f.motsCles || []).forEach((w) => {
         const key = w.toLowerCase();
         if (!map.has(key)) map.set(key, f.id);
       });
     });
-    setWordMap(map);
-  }, [fiches, currentId]);
+
+    return map;
+  }, [currentId]);
+
+  const terms = Array.from(wordMap.keys())
+    .sort((a, b) => b.length - a.length);
 
   const renderProcessed = () => {
-    const linked = new Set();
+    if (!text || !terms.length) return text;
+
+    const regex = new RegExp(
+      `(${terms.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`,
+      'giu'
+    );
+
     const result = [];
-    let i = 0;
-    const regex = /\b\w+\b/g;
+    let lastIndex = 0;
     let match;
+    const linked = new Set();
+
     while ((match = regex.exec(text)) !== null) {
-      const word = match[0];
-      const lower = word.toLowerCase();
-      result.push(text.slice(i, match.index));
-      if (wordMap.has(lower) && !linked.has(lower)) {
-        const id = wordMap.get(lower);
+      result.push(text.slice(lastIndex, match.index));
+
+      const key = match[0].toLowerCase();
+      const id = wordMap.get(key);
+
+      if (id !== undefined && !linked.has(key)) {
         result.push(
-          <Link key={id} to={`/fiche/${id}`} className="auto-link">
-            {word}
+          <Link
+            key={`${id}-${match.index}`}
+            to={`/fiche/${id}`}
+            className="text-red-600 font-semibold hover:text-red-800 hover:underline transition-colors duration-200"
+          >
+            {match[0]}
           </Link>
         );
-        linked.add(lower);
+
+        linked.add(key);
       } else {
-        result.push(word);
+        result.push(match[0]);
       }
-      i = regex.lastIndex;
+
+      lastIndex = regex.lastIndex;
     }
-    result.push(text.slice(i));
+
+    result.push(text.slice(lastIndex));
+
     return result;
   };
 

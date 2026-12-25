@@ -1,1 +1,448 @@
-[{\"id\": \"victor-hugo\", \"categorie\": \"Auteur\", \"titre\": \"Victor Hugo\", \"dates\": \"1802-1885\", \"resume\": \"Victor Hugo était un écrivain français du XIXe siècle, connu pour ses romans, poésies et pièces de théâtre.\", \"sections\": [{\"sousTitre\": \"Biographie\", \"contenu\": \"Né à Besançon, il a grandi à Paris.\"}, {\"sousTitre\": \"Œuvre majeure\", \"contenu\": \"Les Misérables, Notre-Dame de Paris.\"}], \"citations\": [{\"texte\": \"La vie est un livre dont chaque chapitre est une page.\", \"source\": \"Les Misérables\"}], \"motsCles\": [\"Hugo\", \"Victor Hugo\"]}, {\"id\": \"jane-austen\", \"categorie\": \"Auteur\", \"titre\": \"Jane Austen\", \"dates\": \"1775-1817\", \"resume\": \"Jane Austen est une romancière anglaise du début du XIXe siècle, célèbre pour ses romans de mœurs.\", \"sections\": [{\"sousTitre\": \"Vie personnelle\", \"contenu\": \"Fille d'un clerc, elle n'a jamais marié.\"}, {\"sousTitre\": \"Réception\", \"contenu\": \"Ses œuvres ont été publiées anonymement.\"}], \"citations\": [{\"texte\": \"Il n'y a rien de plus doux que le silence d'un livre.\", \"source\": \"Orgueil et Préjugés\"}], \"motsCles\": [\"Austen\", \"Jane Austen\"]}]"
+[
+  {
+    "id": "Victor-Hugo",
+    "categorie": "écrivain",
+    "titre": "Victor Hugo",
+    "dates": "1802-1885",
+    "resume": "Victor Hugo (1802-1885) est l'écrivain majeur du romantisme français, célèbre pour ses romans et poèmes (Les Misérables, Les Contemplations) autant que pour son exil politique et ses combats contre la misère et la peine de mort.",
+    "sections": [
+      {
+        "sousTitre": "Biographie",
+        "contenu": "Né à Besançon en 1802 et mort à Paris en 1885, Victor-Marie Hugo est l'écrivain le plus emblématique du romantisme français, dont l'œuvre monumentale couvre la poésie, le théâtre et le roman.\nFils d'un général d'Empire, il grandit entre Paris, l'Italie et l'Espagne avant de fonder le Cénacle romantique et de se marier avec Adèle Foucher en 1822. Il bouleverse les règles du théâtre classique en 1830 avec la bataille d'Hernani et publie son premier grand succès romanesque, Notre-Dame de Paris, en 1831. Élu à l'Académie française en 1841, il devient une figure centrale de la vie intellectuelle et littéraire parisienne.\nEn 1843, la noyade accidentelle de sa fille aînée Léopoldine plonge l'écrivain dans un profond silence littéraire et inspirera plus tard son recueil majeur, Les Contemplations, paru en 1856. Nommé pair de France puis élu député en 1848, il s'engage ardemment pour la République, l'instruction gratuite, la lutte contre la misère (déjà amorcée dans Le Dernier Jour d'un condamné en 1829) et l'abolition de la peine de mort.\nOpposé au coup d'État du 2 décembre 1851, il choisit l'exil pendant près de vingt ans à Bruxelles, puis sur les îles anglo-normandes de Jersey et Guernesey, période durant laquelle il rédige Les Châtiments, La Légende des siècles et achève Les Misérables en 1862. Rentré en France à la chute du Second Empire en 1870, il devient une véritable légende vivante de la Troisième République et reçoit des funérailles nationales suivies par plus de deux millions de personnes avant d'être inhumé au Panthéon en 1885."
+      },
+      {
+        "sousTitre": "Esthétique et grands thèmes",
+        "contenu": "Chef de file du romantisme, Hugo rejette les règles rigides du classicisme au nom de la liberté dans l'art (Préface de Cromwell, 1827) : il mêle le sublime et le grotesque, le tragique et le populaire.\nSon écriture repose sur de puissants contrastes (ombre et lumière, misère et grandeur morale), un souffle épique et une vision du poète comme un « mage » ou un guide chargé d'éclairer le peuple.\nSes thèmes majeurs articulent l'intime et l'universel : le deuil et la mémoire (Les Contemplations), le progrès social, la justice, la pitié envers les opprimés (Les Misérables) et la satire politique contre la tyrannie (Les Châtiments)."
+      },
+      {
+        "sousTitre": "Utilité en dissertation et commentaire",
+        "contenu": "En commentaire, repérer l'opposition entre le sublime et le grotesque, les antithèses, l'hyperbole ou la posture du poète-prophète permet d'ancrer immédiatement l'analyse dans l'esthétique romantique.\nEn dissertation, Hugo est une référence centrale sur les liens entre littérature et engagement, la fonction morale et politique de l'écrivain, la représentation du peuple ou la transfiguration du deuil personnel en expérience universelle."
+      }
+    ],
+    "citations": [
+      {
+        "texte": "Ce sont les ténèbres qui font la lumière.",
+        "source": "Les Misérables (1862)"
+      },
+      {
+        "texte": "Ah ! insensé, qui crois que je ne suis pas toi !",
+        "source": "Les Contemplations, Préface (1856)"
+      },
+      {
+        "texte": "Le romantisme, tant de fois mal défini, n'est à tout prendre que le libéralisme en littérature.",
+        "source": "Hernani, Préface (1830)"
+      }
+    ],
+    "motsCles": [
+      "Victor-Marie",
+      "Victor",
+      "Hugo"
+    ]
+  },
+  {
+    "id": "Alfred-de-Musset",
+    "categorie": "écrivain",
+    "titre": "Alfred de Musset",
+    "dates": "1810-1857",
+    "resume": "Alfred de Musset (1810-1857) est une figure majeure du romantisme français, célèbre pour son théâtre de la passion et du désenchantement (On ne badine pas avec l'amour, Lorenzaccio) ainsi que pour sa poésie lyrique inspirée par sa liaison tourmentée avec George Sand.",
+    "sections": [
+      {
+        "sousTitre": "Biographie",
+        "contenu": "Né à Paris en 1810 et mort dans la même ville en 1857, Alfred de Musset incarne la génération romantique du « mal du siècle », partagée entre idéal absolu et désenchantement.\nIssu d'un milieu cultivé et libéral, élève brillant, il fréquente très jeune le Cénacle romantique autour de Victor Hugo dès 1828, tout en cultivant une posture de dandy désinvolte et ironique. Après l'échec scénique de La Nuit vénitienne en 1830, il renonce provisoirement à la représentation et invente le « spectacle dans un fauteuil » : des pièces publiées en revue, libérées des contraintes matérielles et de la censure de la scène.\nEn 1833, il entame une passion tumultueuse avec l'écrivaine George Sand. Leur voyage à Venise en 1834 tourne au drame et s'achève par une rupture douloureuse qui devient le moteur de ses chefs-d'œuvre : les drames On ne badine pas avec l'amour et Lorenzaccio (1834), le cycle poétique des Nuits (1835-1837) et son roman autobiographique La Confession d'un enfant du siècle (1836).\nÉlu à l'Académie française en 1852, mais miné par la maladie, l'alcool et le sentiment d'avoir épuisé son inspiration, il meurt prématurément à l'âge de quarante-six ans."
+      },
+      {
+        "sousTitre": "Esthétique et grands thèmes",
+        "contenu": "Bien qu'issu du romantisme, Musset garde une distance critique envers ses excès : il mêle l'héritage classique et marivaudien (marivaudage, finesse psychologique, proverbes dramatiques) à la liberté du drame romantique (mélange des registres comique et tragique, éclatement des lieux et du temps).\nSon théâtre est souvent marqué par le dédoublement du moi (Cœlio et Octave, Perdican et Camille) et le motif du masque qui finit par coller au visage.\nSes thèmes centraux sont le « mal du siècle » d'une jeunesse privée d'idéal après l'Empire, la souffrance amoureuse conçue comme source de création poétique, l'orgueil qui empêche d'aimer et l'échec de l'action politique face à la corruption (Lorenzaccio)."
+      },
+      {
+        "sousTitre": "Utilité en dissertation et commentaire",
+        "contenu": "En commentaire, repérer le glissement du badinage léger au registre tragique, le dédoublement des personnages ou le lyrisme de la plainte permet de caractériser immédiatement l'originalité de l'écriture de Musset.\nEn dissertation (notamment sur On ne badine pas avec l'amour ou Lorenzaccio), Musset est incontournable pour analyser les jeux de l'amour et de l'orgueil, les frontières entre comédie et tragédie, le « spectacle dans un fauteuil » (théâtre à lire vs théâtre à jouer) ou la désillusion politique et existentielle."
+      }
+    ],
+    "citations": [
+      {
+        "texte": "On est souvent trompé en amour, souvent blessé et souvent malheureux ; mais on aime, et quand on est sur le bord de sa tombe, on se retourne pour regarder en arrière ; et on se dit : J'ai souffert souvent, je me suis trompé quelquefois, mais j'ai aimé.",
+        "source": "On ne badine pas avec l'amour, Acte II, scène 5 (1834)"
+      },
+      {
+        "texte": "Les plus désespérés sont les chants les plus beaux, / Et j'en sais d'immortels qui sont de purs sanglots.",
+        "source": "Poésies nouvelles, « La Nuit de mai » (1835)"
+      },
+      {
+        "texte": "Le vice a été pour moi un vêtement ; maintenant il est collé à ma peau.",
+        "source": "Lorenzaccio, Acte III, scène 3 (1834)"
+      }
+    ],
+    "motsCles": [
+      "Alfred",
+      "Musset"
+    ]
+  },
+  {
+    "id": "Voltaire",
+    "categorie": "écrivain",
+    "titre": "Voltaire",
+    "dates": "1694-1778",
+    "resume": "Voltaire, de son vrai nom François-Marie Arouet (1694-1778), est la figure emblématique des Lumières françaises, célèbre pour ses contes philosophiques (Candide, Zadig), son usage redoutable de l'ironie et ses combats contre le fanatisme religieux et l'injustice.",
+    "sections": [
+      {
+        "sousTitre": "Biographie",
+        "contenu": "Né à Paris en 1694 et mort dans la même ville en 1778, François-Marie Arouet, dit Voltaire, incarne l'esprit des Lumières au XVIIIe siècle par une œuvre immense mêlant théâtre, poésie, histoire, essais et contes philosophiques.\nFils d'un notaire parisien, formé chez les jésuites, il connaît très tôt le succès mondain mais aussi la censure : emprisonné à la Bastille puis bâtonné sur ordre du chevalier de Rohan, il s'exile en Angleterre de 1726 à 1728. Il y découvre un modèle de liberté politique, religieuse et philosophique qu'il célèbre dans les Lettres philosophiques (1734), aussitôt condamnées et brûlées.\nAprès un séjour intellectuel auprès d'Émilie du Châtelet au château de Cirey, puis à la cour de Frédéric II de Prusse (1750-1753), il publie ses célèbres contes philosophiques (Zadig en 1747, Micromégas en 1752, Candide en 1759) dans lesquels il critique l'optimisme béat et les abus de son temps.\nInstallé à Ferney, à la frontière suisse, à partir de 1759, il devient le « patriarche de Ferney » et met sa plume au service des victimes de l'intolérance judiciaire et religieuse, notamment lors des affaires Calas (Traité sur la tolérance, 1763), Sirven et du chevalier de La Barre. Acclamé lors de son retour triomphal à Paris en 1778, il meurt peu après et sera transféré au Panthéon sous la Révolution en 1791."
+      },
+      {
+        "sousTitre": "Esthétique et grands thèmes",
+        "contenu": "Voltaire privilégie une écriture vive, claire et incisive (« plaire et instruire ») afin de contourner la censure et de toucher un large public mondain : il invente et perfectionne le conte philosophique, qui déguise une réflexion critique sous les apparences d'un récit d'aventures merveilleux ou oriental.\nSon arme littéraire principale est l'ironie : antiphrase, faux naïf (Candide), fausse logique, hyperbole absurde et décalage entre un ton détaché et l'horreur des faits décrits (la guerre, l'esclavage, l'Inquisition).\nSes grands combats portent sur la raison contre les préjugés, la tolérance religieuse contre le fanatisme (« Écrasons l'infâme »), la liberté d'expression, la critique de l'optimisme providentialiste de Leibniz (« tout est au mieux ») et la recherche d'un bonheur concret par l'action humaine."
+      },
+      {
+        "sousTitre": "Utilité en dissertation et commentaire",
+        "contenu": "En commentaire, repérer les procédés de l'ironie voltairienne (antiphrases, connecteurs logiques fallacieux, regard naïf) et montrer comment le rire sert à disqualifier une absurdité morale, sociale ou religieuse est un réflexe décisif.\nEn dissertation, Voltaire est une référence incontournable sur la littérature d'idées, le rôle de la fiction et du divertissement au service de la critique sociale, l'engagement de l'intellectuel face à l'injustice et la définition des Lumières."
+      }
+    ],
+    "citations": [
+      {
+        "texte": "Il faut cultiver notre jardin.",
+        "source": "Candide ou l'Optimisme, chapitre 30 (1759)"
+      },
+      {
+        "texte": "La discorde est le plus grand mal du genre humain, et la tolérance en est le seul remède.",
+        "source": "Dictionnaire philosophique, article « Tolérance » (1764)"
+      },
+      {
+        "texte": "Si Dieu n'existait pas, il faudrait l'inventer.",
+        "source": "Épître à l'auteur du livre des Trois Imposteurs (1769)"
+      }
+    ],
+    "motsCles": [
+      "Voltaire",
+      "François-Marie Arouet"
+    ]
+  },
+  {
+    "id": "Le-Romantisme",
+    "categorie": "mouvement",
+    "titre": "Le Romantisme",
+    "dates": "1820-1850",
+    "resume": "Le romantisme est un mouvement culturel et littéraire européen majeur de la première moitié du XIXe siècle qui privilégie l'expression du « moi », la sensibilité, l'imagination et la liberté créatrice contre les règles rigides du classicisme.",
+    "sections": [
+      {
+        "sousTitre": "Contexte et repères historiques",
+        "contenu": "Né en Allemagne (Sturm und Drang) et en Angleterre à la fin du XVIIIe siècle, le romantisme s'épanouit en France à partir de 1820 avec les Méditations poétiques d'Alphonse de Lamartine, avant de s'imposer grâce au Cénacle réuni autour de Victor Hugo et à la bataille d'Hernani en 1830.\nIl naît dans un climat d'instabilité historique post-révolutionnaire : après la chute de l'Empire napoléonien en 1815 et la Restauration monarchique, une génération désenchantée éprouve le « mal du siècle », un sentiment de vide existentiel, de mélancolie et d'inadaptation à une société jugée matérialiste et bourgeoise.\nPorté par des figures majeures comme Chateaubriand (précurseur), Lamartine, Hugo, Vigny, Musset, George Sand ou Gérard de Nerval, le mouvement s'essouffle autour de 1848-1850 face à l'essor du réalisme et du Parnasse."
+      },
+      {
+        "sousTitre": "Esthétique et grands thèmes",
+        "contenu": "En réaction contre l'esthétique classique fondée sur la raison, l'ordre et l'imitation des Anciens, le romantisme revendique la primauté du sentiment, de la passion et du génie individuel.\nIl privilégie le registre lyrique (expression de l'intime, du deuil, de l'amour et du passage du temps), la communion avec une nature grandiose et sauvage qui reflète les états d'âme du poète, ainsi que le goût du mystère, du rêve, du Moyen Âge et de l'ailleurs.\nParallèlement à ce lyrisme intime, un romantisme social et engagé se développe : l'écrivain se voit comme un guide ou un prophète chargé d'éclairer le peuple et de défendre la liberté (Les Misérables de Hugo, les romans champêtres et sociaux de George Sand)."
+      },
+      {
+        "sousTitre": "Le drame romantique",
+        "contenu": "Théorisé par Victor Hugo dans la Préface de Cromwell (1827) et illustré par Hernani (1830), Ruy Blas (1838) ou Lorenzaccio (1834) d'Alfred de Musset, le drame romantique révolutionne la scène théâtrale en brisant les carcans de la tragédie classique.\nIl abolit la règle des trois unités (temps, lieu, action) pour embrasser toute la complexité de l'Histoire, rejette la bienséance en montrant la violence ou la passion sur scène, et assouplit l'alexandrin.\nSon principe esthétique central est le mélange des genres et des registres : le sublime (héroïsme, idéal, noblesse d'âme) côtoie le grotesque (trivialité, laideur, humour populaire) afin de représenter la vérité totale de la nature humaine."
+      },
+      {
+        "sousTitre": "Utilité en dissertation et commentaire",
+        "contenu": "En commentaire, repérer l'épanchement du « moi » (pronom « je », ponctuation expressive), la projection des sentiments dans un paysage (nature-reflet) ou le mélange du sublime et du grotesque permet d'identifier et d'interpréter efficacement un texte romantique.\nEn dissertation, le romantisme est une référence clé pour traiter les liens entre littérature et sensibilité, le statut du poète (être incompris ou guide du peuple), le renouvellement des formes théâtrales (contre les règles classiques) ou la fuite dans le rêve et la nature face au réel."
+      }
+    ],
+    "citations": [
+      {
+        "texte": "Il faut que le poète garde ses yeux fixés sur la nature, mais il faut aussi qu'il regarde en lui-même.",
+        "source": "Victor Hugo, Préface des Odes et Ballades (1826)"
+      },
+      {
+        "texte": "Tout ce qui est dans la nature est dans l'art.",
+        "source": "Victor Hugo, Préface de Cromwell (1827)"
+      },
+      {
+        "texte": "Un seul être vous manque, et tout est dépeuplé.",
+        "source": "Alphonse de Lamartine, Méditations poétiques, « L'Isolement » (1820)"
+      }
+    ],
+    "motsCles": [
+      "Romantisme",
+      "Drame romantique"
+    ]
+  },
+  {
+    "id": "Le-Classicisme",
+    "categorie": "mouvement",
+    "titre": "Le Classicisme",
+    "dates": "1660-1715",
+    "resume": "Le classicisme est un mouvement esthétique et littéraire français majeur de la seconde moitié du XVIIe siècle (règne de Louis XIV) qui repose sur la recherche de l'ordre, de la mesure, de la clarté et de l'équilibre, en prenant pour modèles les auteurs de l'Antiquité.",
+    "sections": [
+      {
+        "sousTitre": "Contexte et repères historiques",
+        "contenu": "Le classicisme s'épanouit en France sous le règne personnel de Louis XIV (à partir de 1661) jusqu'à sa mort en 1715, en réaction aux excès, au désordre et à l'instabilité de l'esthétique baroque.\nIl accompagne l'affirmation de la monarchie absolue, qui cherche à centraliser et encadrer la vie intellectuelle et artistique (création de l'Académie française par Richelieu dès 1635, mécénat royal à la cour de Versailles) tout en célébrant la grandeur du Roi-Soleil.\nDans la société de cour s'impose l'idéal moral et social de l'« honnête homme » : un individu cultivé, mesuré, poli, maître de ses passions, qui sait briller en société sans jamais se mettre en avant avec excès."
+      },
+      {
+        "sousTitre": "Esthétique, règles et grands thèmes",
+        "contenu": "Théorisé notamment par Nicolas Boileau dans L'Art poétique (1674), le classicisme érige la raison, la clarté et le naturel en principes suprêmes (« Ce que l'on conçoit bien s'énonce clairement ») et prône l'imitation des Anciens (Homère, Virgile, Sophocle, Horace).\nSon but moral est de « plaire et instruire » (docere et placere) en peignant la nature humaine universelle, l'analyse lucide des passions (amour, orgueil, jalousie, hypocrisie) et la condition de l'homme face à son destin ou à Dieu.\nAu théâtre, l'esthétique classique obéit à des règles strictes : la séparation des genres (tragédie noble en alexandrins vs comédie), la règle des trois unités (une seule action, en un seul lieu, en vingt-quatre heures), la vraisemblance (ce qui paraît crédible au spectateur) et la bienséance (ne pas choquer la morale ni montrer le sang ou la mort sur scène)."
+      },
+      {
+        "sousTitre": "Auteurs et genres majeurs",
+        "contenu": "Le théâtre domine le siècle classique avec les tragédies de Jean Racine (Phèdre, Andromaque, Britannicus), centrées sur la fatalité des passions, les pièces héroïques de Pierre Corneille (Le Cid, Horace) et les comédies de caractère et de mœurs de Molière (Le Tartuffe, Dom Juan, Le Misanthrope), qui corrige les vices par le rire (« castigat ridendo mores »).\nLe classicisme brille aussi dans les genres moraux et brefs : les Fables de Jean de La Fontaine, les Maximes de La Rochefoucauld, les Caractères de La Bruyère, ainsi que l'analyse psychologique du roman avec La Princesse de Clèves (1678) de Madame de La Fayette."
+      },
+      {
+        "sousTitre": "Utilité en dissertation et commentaire",
+        "contenu": "En commentaire, identifier le respect des règles théâtrales (bienséance, unités), la structure équilibrée de l'alexandrin, le registre tragique ou satirique et la dimension moraliste permet d'ancrer immédiatement l'explication.\nEn dissertation, le classicisme est indispensable comme point de repère (souvent par opposition au romantisme ou au théâtre contemporain) sur la contrainte créatrice, la fonction morale du rire et de la fable, ou la peinture universelle des passions humaines."
+      }
+    ],
+    "citations": [
+      {
+        "texte": "Ce que l'on conçoit bien s'énonce clairement, / Et les mots pour le dire arrivent aisément.",
+        "source": "Nicolas Boileau, L'Art poétique, Chant I (1674)"
+      },
+      {
+        "texte": "Qu'en un lieu, qu'en un jour, un seul fait accompli / Tienne jusqu'à la fin le théâtre rempli.",
+        "source": "Nicolas Boileau, L'Art poétique, Chant III (1674)"
+      },
+      {
+        "texte": "Je me sers d'animaux pour instruire les hommes.",
+        "source": "Jean de La Fontaine, Fables, « À Monseigneur le Dauphin » (1668)"
+      }
+    ],
+    "motsCles": [
+      "Classicisme",
+      "Règle des trois unités",
+      "Bienséance et vraisemblance"
+    ]
+  },
+  {
+    "id": "Les-Lumieres",
+    "categorie": "mouvement",
+    "titre": "Les Lumières",
+    "dates": "1715-1789",
+    "resume": "Les Lumières sont un mouvement philosophique, littéraire et culturel européen majeur du XVIIIe siècle qui combat l'obscurantisme, le fanatisme et l'absolutisme par le recours à la raison critique, à la science et à la diffusion du savoir.",
+    "sections": [
+      {
+        "sousTitre": "Contexte et repères historiques",
+        "contenu": "Né en Angleterre (Locke, Newton) et prolongé en France entre la mort de Louis XIV en 1715 et la Révolution française de 1789, le mouvement tire son nom de la métaphore de la lumière de la raison dissipant les ténèbres de l'ignorance et des préjugés.\nLes « philosophes » (Voltaire, Montesquieu, Diderot, Rousseau, d'Alembert, Condorcet) ne sont pas des penseurs isolés mais des intellectuels engagés dans la cité : ils échangent dans les salons parisiens, les cafés, les académies et les correspondances européennes, s'attirant parfois la faveur de « despotes éclairés » (Frédéric II de Prusse, Catherine II de Russie).\nMalgré la censure royale et religieuse (embastillement, autodafés, exil), ils réussissent à mener à bien l'entreprise monumentale de l'Encyclopédie (1751-1772), dirigée par Diderot et d'Alembert pour rassembler et diffuser toutes les connaissances humaines."
+      },
+      {
+        "sousTitre": "Idées forces et grands thèmes",
+        "contenu": "Le principe fondamental des Lumières est l'autonomie de la raison et l'esprit critique : refuser les dogmes imposés par l'autorité ou la tradition pour tout examiner par l'expérience et le doute méthodique.\nSur le plan religieux et moral, les Lumières défendent la tolérance (Voltaire, Traité sur la tolérance), la liberté de conscience et dénoncent le fanatisme, l'Inquisition et l'esclavage (Montesquieu, De l'esprit des lois ; Olympe de Gouges).\nSur le plan politique, ils remettent en cause l'absolutisme de droit divin au nom du droit naturel, de l'égalité civile, de la séparation des pouvoirs (Montesquieu) et de la souveraineté du peuple fondée sur le contrat social (Rousseau), tout en croyant au progrès humain par l'éducation."
+      },
+      {
+        "sousTitre": "Formes et esthétique littéraire",
+        "contenu": "Pour toucher un large public (« plaire et instruire ») et déjouer la censure, les écrivains des Lumières privilégient des formes vives, accessibles et souvent obliques.\nIls utilisent l'ironie, la satire et le décentrement du regard : le roman épistolaire à regard étranger (Lettres persanes de Montesquieu), le conte philosophique (Zadig, Candide, Micromégas de Voltaire), le dialogue philosophique (Diderot, Le Neveu de Rameau), l'article de dictionnaire subversif (Dictionnaire philosophique, Encyclopédie) et la comédie satirique (Beaumarchais, Le Mariage de Figaro)."
+      },
+      {
+        "sousTitre": "Utilité en dissertation et commentaire",
+        "contenu": "En commentaire, repérer les procédés de l'argumentation indirecte (ironie, antiphrase, regard naïf, fable ou conte) ou directe (connecteurs logiques, lexique de la raison et de la nature) permet de montrer comment le texte déconstruit un préjugé.\nEn dissertation, les Lumières constituent la référence centrale sur la littérature d'idées, le rôle critique et émancipateur de l'écrivain, le recours au détour de la fiction pour contourner la censure et la foi dans le progrès par le savoir."
+      }
+    ],
+    "citations": [
+      {
+        "texte": "Sapere aude ! Aie le courage de te servir de ton propre entendement ! Voilà la devise des Lumières.",
+        "source": "Emmanuel Kant, Qu'est-ce que les Lumières ? (1784)"
+      },
+      {
+        "texte": "Le but d'une Encyclopédie est de rassembler les connaissances éparses sur la surface de la terre [...] afin que nos neveux, devenant plus instruits, deviennent en même temps plus vertueux et plus heureux.",
+        "source": "Denis Diderot, Encyclopédie, article « Encyclopédie » (1755)"
+      },
+      {
+        "texte": "Sans la liberté de blâmer, il n'est point d'éloge flatteur.",
+        "source": "Beaumarchais, Le Mariage de Figaro, Acte V, scène 3 (1784)"
+      }
+    ],
+    "motsCles": [
+      "Lumières",
+      "Les lumières"
+    ]
+  },
+  {
+    "id": "Hernani",
+    "categorie": "œuvre",
+    "titre": "Hernani",
+    "dates": "1830",
+    "resume": "Hernani (1830) est le drame romantique emblématique de Victor Hugo, célèbre pour la « bataille » déclenchée lors de sa création entre classiques et romantiques, qui met en scène l'amour tragique entre un hors-la-loi rebelle et Doña Sol face au pouvoir royal.",
+    "sections": [
+      {
+        "sousTitre": "Contexte et résumé",
+        "contenu": "Représentée le 25 février 1830 à la Comédie-Française, Hernani provoque une véritable « bataille » esthétique et politique opposant les partisans de la tragédie classique aux jeunes romantiques menés par Théophile Gautier, marquant le triomphe du drame romantique quelques mois avant la révolution de Juillet.\nL'action se déroule en Espagne en 1519 : Doña Sol aime Hernani, un proscrit noble devenu chef de brigands pour venger son père exécuté par le roi d'Espagne. Mais elle est aussi convoitée par son vieux tuteur, le duc Don Ruy Gomez de Silva, et par le roi Don Carlos (futur Charles Quint).\nAprès avoir épargné le roi à Aix-la-Chapelle et obtenu son pardon ainsi que la main de Doña Sol, Hernani doit honorer un serment fatal prêté à Don Ruy Gomez : au son du cor, il accepte de mourir le soir même de ses noces, entraînant Doña Sol dans le suicide."
+      },
+      {
+        "sousTitre": "Esthétique et grands thèmes",
+        "contenu": "Hernani applique les principes de la Préface de Cromwell (1827) : rupture des unités de lieu (Saragosse, montagnes d'Aragon, Aix-la-Chapelle) et de temps, rejet de la bienséance (scènes d'amour passionné, suicides sur scène), rejet de l'alexandrin rigide par le rejet et l'enjambement, et mélange du sublime et du grotesque.\nLa pièce explore le conflit entre l'honneur féodal (le serment sacré du cor), la passion amoureuse absolue, la révolte de l'individu marginal (« une force qui va ») contre l'ordre établi et la maturation politique du souverain qui passe de tyran impulsif à empereur clément (monologue d'Aix-la-Chapelle)."
+      },
+      {
+        "sousTitre": "Utilité en dissertation et commentaire",
+        "contenu": "En commentaire, analyser la dislocation de l'alexandrin, les didascalies détaillées (cachettes, jeux de scène), le lyrisme amoureux du duo final ou la grandeur épique du monologue de Don Carlos permet de montrer concrètement la révolution du drame romantique.\nEn dissertation, Hernani est l'œuvre de référence sur le renouvellement des règles théâtrales (contre le classicisme), la figure du héros romantique marginal et fatal, le poids de l'honneur et du serment ou la dimension politique de la scène."
+      }
+    ],
+    "citations": [
+      {
+        "texte": "Tu me crois peut-être / Un homme comme sont tous les autres, un être / Intelligent, qui court droit au but qu'il rêva. / Détrompe-toi. Je suis une force qui va !",
+        "source": "Hernani, Acte III, scène 4 (1830)"
+      },
+      {
+        "texte": "Oui, de ta suite, ô roi ! de ta suite ! — J'en suis !",
+        "source": "Hernani, Acte I, scène 4 (1830)"
+      },
+      {
+        "texte": "Ah ! le vieux ! / Il a pris tout ! — Le cœur, l'amour, la femme !",
+        "source": "Hernani, Acte I, scène 2 (1830)"
+      }
+    ],
+    "motsCles": [
+      "Hernani",
+      "Bataille d'Hernani"
+    ]
+  },
+  {
+    "id": "Claude-Gueux",
+    "categorie": "œuvre",
+    "titre": "Claude Gueux",
+    "dates": "1834",
+    "resume": "Claude Gueux (1834) est un court récit engagé de Victor Hugo inspiré d'un fait divers réel, qui dénonce la misère sociale, la cruauté du système carcéral et l'absurdité de la peine de mort à travers le destin tragique d'un ouvrier condamné à l'échafaud.",
+    "sections": [
+      {
+        "sousTitre": "Contexte et résumé",
+        "contenu": "Publié en 1834 dans la Revue de Paris (cinq ans après Le Dernier Jour d'un condamné), Claude Gueux s'appuie sur une affaire criminelle réelle jugée à Troyes en 1832.\nClaude Gueux, un ouvrier pauvre mais honnête et intelligent, vole un pain pour nourrir sa compagne et son enfant durant un hiver rigoureux : il est condamné à cinq ans de prison à Clairvaux.\nEn prison, il gagne le respect de ses codétenus mais subit le harcèlement sadique du directeur des ateliers, M. D., qui finit par le séparer arbitrairement de son seul ami, le jeune Albin. Poussé à bout après avoir vainement supplié le directeur, Claude tue ce dernier d'un coup de hache devant les prisonniers, tente de se suicider, puis est jugé et guillotiné."
+      },
+      {
+        "sousTitre": "Esthétique et grands thèmes",
+        "contenu": "L'œuvre hybride le récit réaliste inspiré du fait divers et le plaidoyer politique et moral : la narration sobre et pathétique de la première partie cède la place à un réquisitoire direct adressé aux députés dans la conclusion.\nHugo y développe une thèse sociale forte : le crime n'est pas le fruit d'une nature mauvaise mais de la misère et du manque d'instruction (« Cette tête de l'homme du peuple, cultivez-la »).\nLe texte dénonce l'inhumanité de la justice de classe (qui punit le vol de survie plus durement que l'abus de pouvoir), l'arbitraire pénitentiaire et l'inutilité morale de la peine capitale."
+      },
+      {
+        "sousTitre": "Utilité en dissertation et commentaire",
+        "contenu": "En commentaire, repérer le contraste entre la noblesse morale de Claude (figure christique) et la bassesse mesquine du directeur, ainsi que les procédés oratoires de la péroraison finale (apostrophes, questions rhétoriques, antithèses) met en lumière l'art de la persuasion hugolienne.\nEn dissertation, Claude Gueux est un appui idéal sur la littérature engagée, le passage du fait divers à la cause universelle, le lien entre justice sociale et instruction, et le combat contre la peine de mort."
+      }
+    ],
+    "citations": [
+      {
+        "texte": "Voyez Claude Gueux. Cerveau bien fait, cœur bien fait, sans aucun doute. Mais le sort le met dans une société si mal faite qu'il finit par voler ; la société le met dans une prison si mal faite qu'il finit par tuer.",
+        "source": "Claude Gueux (1834)"
+      },
+      {
+        "texte": "Cette tête de l'homme du peuple, cultivez-la, défrichez-la, arrosez-la, fécondez-la, éclairez-la, moralisez-la, utilisez-la ; vous n'aurez pas besoin de la couper.",
+        "source": "Claude Gueux (1834)"
+      },
+      {
+        "texte": "Le peuple a faim, le peuple a froid. La misère le pousse au crime ou au vice, selon le sexe.",
+        "source": "Claude Gueux (1834)"
+      }
+    ],
+    "motsCles": [
+      "Claude Gueux"
+    ]
+  },
+  {
+    "id": "On-ne-badine-pas-avec-l-amour",
+    "categorie": "œuvre",
+    "titre": "On ne badine pas avec l'amour",
+    "dates": "1834",
+    "resume": "On ne badine pas avec l'amour (1834) est un proverbe dramatique d'Alfred de Musset qui montre comment l'orgueil et les jeux de séduction cruels entre deux jeunes gens qui s'aiment, Perdican et Camille, conduisent au sacrifice tragique d'une innocente, Rosette.",
+    "sections": [
+      {
+        "sousTitre": "Contexte et résumé",
+        "contenu": "Publiée en 1834 dans la Revue des Deux Mondes (et créée sur scène seulement en 1861), la pièce appartient au « spectacle dans un fauteuil » imaginé par Musset après sa rupture avec George Sand.\nAu château du Baron, son fils Perdican, tout juste docteur, retrouve sa cousine Camille qui sort du couvent ; le Baron souhaite les marier. Mais Camille, endoctrinée par les religieuses qui lui ont peint l'amour masculin comme trompeur, repousse froidement Perdican et décide de retourner au couvent.\nBlessé dans son amour-propre, Perdican entreprend de séduire Rosette, la sœur de lait naïve de Camille, sous les yeux de cette dernière. Pris au piège de leur duel d'orgueil et de jalousie, Perdican et Camille finissent par s'avouer leur amour dans l'oratoire, mais Rosette, qui les écoutait cachée, meurt de chagrin et d'effroi."
+      },
+      {
+        "sousTitre": "Esthétique et grands thèmes",
+        "contenu": "La pièce mêle la légèreté du proverbe dramatique et du marivaudage (quiproquos, badinage amoureux, personnages grotesques comme Bridaine, Blazius et Dame Pluche qui forment un chœur bouffon) à une fatalité tragique implacable.\nElle illustre le dédoublement du héros mussetien : Perdican joue le libertin cynique alors qu'il aspire à l'amour vrai, tandis que Camille se réfugie derrière la froideur religieuse par peur de souffrir.\nLes thèmes centraux sont les ravages de l'orgueil et de la vanité qui empêchent la sincérité, l'opposition entre l'innocence pure (Rosette) et la corruption morale des adultes, et la sacralisation d'un amour qui vaut la peine d'être vécu malgré la douleur."
+      },
+      {
+        "sousTitre": "Utilité en dissertation et commentaire",
+        "contenu": "En commentaire, repérer le contraste entre les scènes burlesques des fantoches (Blazius, Bridaine) et la tension psychologique des dialogues entre Perdican et Camille, ou analyser la célèbre tirade de la fontaine (Acte II, scène 5) permet de saisir toute la dualité tonale de la pièce.\nEn dissertation, l'œuvre est centrale sur le mélange du comique et du tragique, les jeux de l'amour et du masque, le théâtre à lire (« spectacle dans un fauteuil ») et la critique de l'éducation religieuse ou de l'orgueil."
+      }
+    ],
+    "citations": [
+      {
+        "texte": "Tous les hommes sont menteurs, inconstants, faux, bavards, hypocrites, orgueilleux et lâches, méprisables et sensuels ; toutes les femmes sont perfides, artificieuses, vaniteuses, curieuses et dépravées, mais il y a au monde une chose sainte et sublime, c'est l'union de deux de ces êtres si imparfaits et si affreux.",
+        "source": "On ne badine pas avec l'amour, Acte II, scène 5 (1834)"
+      },
+      {
+        "texte": "Adieu, Perdican ! Elle est morte. Adieu, Perdican !",
+        "source": "On ne badine pas avec l'amour, Acte III, scène 8 (1834)"
+      },
+      {
+        "texte": "On ne badine pas avec l'amour.",
+        "source": "On ne badine pas avec l'amour, Titre / Proverbe (1834)"
+      }
+    ],
+    "motsCles": [
+      "On ne badine pas avec l'amour"
+    ]
+  },
+  {
+    "id": "Zadig",
+    "categorie": "œuvre",
+    "titre": "Zadig ou la Destinée",
+    "dates": "1747",
+    "resume": "Zadig ou la Destinée (1747) est un conte philosophique de Voltaire qui suit les mésaventures d'un jeune sage babylonien persécuté malgré sa vertu et son intelligence, afin d'interroger le rôle du hasard, de la Providence et la possibilité du bonheur humain.",
+    "sections": [
+      {
+        "sousTitre": "Contexte et résumé",
+        "contenu": "Publié d'abord sous le titre Memnon en 1747 puis augmenté sous celui de Zadig ou la Destinée en 1748, ce conte oriental permet à Voltaire de critiquer la société française et la cour de Louis XV sous le masque de l'Orient ancien.\nÀ Babylone, Zadig possède toutes les qualités (richesse, beauté, sagesse, esprit scientifique), mais chacune de ses bonnes actions et de ses preuves d'intelligence lui attire des persécutions : trahi par ses fiancées, jalousement accusé par les courtisans et les prêtres, menacé de mort pour avoir aimé la reine Astarté, il doit fuir et connaît l'esclavage.\nAu terme de son parcours initiatique, il rencontre l'ermite Jesrad (l'ange) qui lui explique que tout mal apparent concourt à un bien supérieur, puis résout les énigmes royales et épouse Astarté pour devenir un roi juste."
+      },
+      {
+        "sousTitre": "Esthétique et grands thèmes",
+        "contenu": "Voltaire utilise le cadre merveilleux des contes orientaux (Les Mille et Une Nuits) pour proposer un récit initiatique rythmé par des rebondissements ironiques qui illustrent « plaire et instruire ».\nLe conte pose une question philosophique majeure : l'homme est-il le jouet d'un hasard absurde ou le monde obéit-il à une Providence juste ? La réponse finale de l'ange Jesrad (« Il n'y a point de hasard ; tout est épreuve, ou punition, ou prévoyance ») suscite le célèbre « Mais... » de Zadig, signe que Voltaire refuse d'accepter aveuglément le mal et l'optimisme béat.\nÀ travers les péripéties, Voltaire fait la satire de l'intolérance religieuse (le souper des peuples), de la justice corrompue, de la vanité des courtisans et valorise la raison empirique et la tolérance."
+      },
+      {
+        "sousTitre": "Utilité en dissertation et commentaire",
+        "contenu": "En commentaire, analyser l'ironie du sort (comment la vertu entraîne systématiquement le malheur), la méthode déductive de Zadig (épisode du chien et du cheval) ou la satire déguisée de la cour de Versailles permet de dégager la portée philosophique du récit.\nEn dissertation, Zadig est une référence incontournable sur le conte philosophique (la fiction comme véhicule des idées des Lumières), le problème du mal et de la destinée, l'exercice de la raison critique et l'idéal du despote éclairé."
+      }
+    ],
+    "citations": [
+      {
+        "texte": "Il n'y a point de hasard ; tout est épreuve, ou punition, ou prévoyance.",
+        "source": "Zadig ou la Destinée, chapitre 20 « L'Ermite » (1747)"
+      },
+      {
+        "texte": "Il vaut mieux hasarder de sauver un coupable que de condamner un innocent.",
+        "source": "Zadig ou la Destinée, chapitre 6 « Le Ministre » (1747)"
+      },
+      {
+        "texte": "Les hommes se sont fait des lois pour s'entre-détruire, mais ils ne s'en sont point fait pour s'aimer.",
+        "source": "Zadig ou la Destinée (1747)"
+      }
+    ],
+    "motsCles": [
+      "Zadig"
+    ]
+  },
+  {
+    "id": "XVIIIe-siecle-contexte",
+    "categorie": "contexte",
+    "titre": "Le XVIIIe siècle",
+    "dates": "1715-1774",
+    "resume": "De la fin austère du règne de Louis XIV à la mort de Louis XV, la France connaît une profonde mutation politique, sociale et intellectuelle : la Régence libère les mœurs et la parole critique, préparant l'essor des Lumières face à un absolutisme contesté.",
+    "sections": [
+      {
+        "sousTitre": "La fin du règne de Louis XIV (1685-1715)",
+        "contenu": "Les dernières décennies du Roi-Soleil sont marquées par l'essoufflement économique, des guerres coûteuses (guerre de Succession d'Espagne), des famines meurtrières (hivers 1693 et 1709) et une austérité religieuse rigide incarnée par Madame de Maintenon et la révocation de l'édit de Nantes en 1685.\nL'absolutisme monarchique, jadis admiré, suscite des critiques croissantes (Fénelon, La Bruyère, Saint-Simon) : la mort de Louis XIV en 1715 est vécue par une grande partie de la population comme un soulagement et ouvre une ère de remise en question des dogmes politiques et religieux."
+      },
+      {
+        "sousTitre": "La Régence de Philippe d'Orléans (1715-1723)",
+        "contenu": "Louis XV n'ayant que cinq ans à la mort de son arrière-grand-père, le pouvoir est exercé par son cousin Philippe d'Orléans, prince cultivé, libéral et libertin, qui quitte Versailles pour réinstaller la cour à Paris (Palais-Royal).\nLa Régence se caractérise par une libération brutale des mœurs, des plaisirs et des idées après l'austérité versaillaise, ainsi que par la crise financière liée au système spéculatif de John Law.\nSur le plan littéraire, cet esprit d'insouciance, de jeu et d'audace critique nourrit les comédies de Marivaux (le marivaudage), le roman libertin et les Lettres persanes de Montesquieu (1721), qui inaugurent la satire sociale des Lumières."
+      },
+      {
+        "sousTitre": "Le règne de Louis XV (1723-1774)",
+        "contenu": "D'abord surnommé « Louis le Bien-Aimé », Louis XV voit sa popularité s'éroder face à l'instabilité ministérielle, aux défaites militaires (perte de l'empire colonial français lors de la guerre de Sept Ans en 1763), à la crise financière et aux conflits incessants avec les Parlements.\nDans le même temps, la société se transforme : essor économique de la bourgeoisie commerçante, développement des salons littéraires tenus par des femmes (Madame Geoffrin, Madame du Deffand) et diffusion des idées nouvelles.\nC'est l'âge d'or des philosophes des Lumières (Voltaire, Montesquieu, Diderot, Rousseau) qui, malgré la censure royale et l'Église, entreprennent de combattre les préjugés et l'absolutisme, notamment à travers l'Encyclopédie (1751-1772)."
+      },
+      {
+        "sousTitre": "Utilité en dissertation et commentaire",
+        "contenu": "En commentaire, relier un texte à ce contexte permet d'expliquer pourquoi les auteurs usent de détours (le regard étranger des Lettres persanes, le conte oriental comme Zadig, le masque de la comédie chez Marivaux ou Beaumarchais) pour contourner la censure royale et religieuse.\nEn dissertation, cette période est essentielle pour montrer comment le déclin de l'autorité absolue et religieuse (crise de la conscience européenne) favorise l'émergence de l'esprit critique, du libertinage des idées et des mœurs, et du combat des Lumières."
+      }
+    ],
+    "citations": [
+      {
+        "texte": "Comment peut-on être Persan ?",
+        "source": "Montesquieu, Lettres persanes, Lettre 30 (1721)"
+      },
+      {
+        "texte": "Il faut cultiver notre jardin.",
+        "source": "Voltaire, Candide (1759)"
+      },
+      {
+        "texte": "Sapere aude ! Aie le courage de te servir de ton propre entendement ! Voilà la devise des Lumières.",
+        "source": "Emmanuel Kant, Qu'est-ce que les Lumières ? (1784)"
+      }
+    ],
+    "motsCles": [
+      "XVIIIe siècle",
+      "Louis XIV",
+      "Philippe d'Orléans",
+      "Louis XV"
+    ]
+  }
+]

@@ -1,7 +1,6 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import HomePage from './pages/HomePage';
 import FichePage from './pages/FichePage';
-import AutoLinkText from './components/AutoLinkText';
 import './index.css';
 
 function App() {

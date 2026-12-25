@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import AutoLinkText from '../components/AutoLinkText';
+import { Link } from 'react-router-dom';
 import fiches from '../data/fiches.json';
 
 const HomePage = () => {
@@ -33,10 +34,11 @@ const HomePage = () => {
             className="ml-4 p-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
           >
             <option value="">Tout</option>
-            <option value="Auteur">Auteur</option>
-            <option value="Oeuvre">Oeuvre</option>
-            <option value="Mouvement">Mouvement</option>
-            <option value="Genre">Genre</option>
+            <option value="écrivain">Auteur</option>
+            <option value="œuvre">Oeuvre</option>
+            <option value="mouvement">Mouvement littéraire</option>
+            <option value="genre">Genre</option>
+            <option value="contexte">contexte historique et littéraire</option>
           </select>
         </div>
       </div>
@@ -46,7 +48,14 @@ const HomePage = () => {
           <div key={fiche.id} className="bg-white rounded-lg shadow-md p-4 hover:shadow-lg">
             <div className="flex justify-between items-center mb-3">
               <span className="inline-block bg-blue-600 text-white text-xs px-2 py-1 rounded">{fiche.categorie}</span>
-              <h2 className="text-xl font-semibold">{fiche.titre}</h2>
+              <h2 className="text-xl font-semibold">
+                <Link
+                  to={`/fiche/${fiche.id}`}
+                  className="text-red-600 hover:text-red-800 hover:underline"
+                >
+                  {fiche.titre}
+                </Link>
+              </h2>
             </div>
             <p className="text-gray-700 mb-2">{fiche.dates}</p>
             <AutoLinkText text={fiche.resume} currentId={fiche.id} className="mt-2" />
